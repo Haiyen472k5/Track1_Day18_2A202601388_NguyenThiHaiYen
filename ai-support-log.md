@@ -1,0 +1,10 @@
+- **AI đã giúp gì:**
+  - Hỗ trợ brainstorm các thuật ngữ và soạn thảo bản nháp định nghĩa, ví dụ ngắn gọn cho content fixture slide.
+  - Hỗ trợ đối chiếu tiêu chí Gate 2 để phát hiện sự trùng lặp cơ chế giữa các đề xuất ban đầu của các thành viên.
+  - Hỗ trợ xây proptotype.
+  - Gợi ý bố cục nộp bài report.
+- **AI sai / hời hợt ở đâu:**
+  - AI hiểu sai ý tưởng xây dựng prototype.
+- **Hành vi tự sửa của tôi (Human Intervention):**
+  - Chuyển quyết định AI từ chủ động (Act) sang bị động (**Don't Act** / chỉ hiển thị khi User click).
+  - Bổ sung nút đóng `[ ✕ ]` rõ ràng và cơ chế recovery quay lại bài học ngay lập tức.
